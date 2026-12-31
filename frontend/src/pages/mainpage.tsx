@@ -28,9 +28,9 @@ export function MainPage(){
 	const [learnMore, setLearnMore] = useState<boolean>(false);
 	const [viewTools, setViewTools] = useState<{ view:boolean, lang:string }>({ view:false, lang:"" });
 	const { get, update } = useVotes({ setTotalVotes, setVote });
-
 	const { getLoading, getIsErr, getErr } = get();
 	const { mutate, updateSuccess, updateLoading, updateIsErr, updateErr } = update();
+
 	const commits = useCommits();
 	const locationRender = useUnmount(hovered, 3000);
 	const voteRender = useUnmount(openVote, 500);
